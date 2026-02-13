@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Сокращение ссылок</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Сокращение ссылок</h1>
+      <form id="form" class="form">
+        <input type="url" id="inputUrl" placeholder="Вставьте длинный URL" required>
+        <button type="submit">Сократить</button>
+      </form>
+      <p id="message" class="message"></p>
+    </header>
+    <main>
+      <table>
+        <thead>
+          <tr>
+            <th>Длинный URL</th>
+            <th>Сокращённый URL</th>
+            <th>Дата создания</th>
+            <th>Переходы</th>
+            <th>Управление</th>
+          </tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </main>
+  </div>
+  <dialog id="editDialog">
+    <form method="dialog">
+      <label>Новый URL</label>
+      <input type="url" id="editUrl" required>
+      <div class="dialog-actions">
+        <button type="submit" id="editSave">Сохранить</button>
+        <button type="button" id="editCancel">Отмена</button>
+      </div>
+    </form>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>
