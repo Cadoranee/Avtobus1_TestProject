@@ -47,7 +47,7 @@
    ```bash
    docker compose up -d --build
    ```
-2. Открыть в браузере: **http://localhost:8080 (порт 80 отдаёт frontend; он проксирует `/api/` и `/r/` на backend).
+2. Открыть в браузере: **http://localhost:80 (порт 80 отдаёт frontend; он проксирует `/api/` и `/r/` на backend).
 
 В этом режиме backend подключается к `mariadb` и `redis` по именам сервисов (переменные окружения в `docker-compose.yml`).
 
